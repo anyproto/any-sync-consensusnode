@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/ahmetb/govvv v0.3.0
-	github.com/anyproto/any-sync v0.14.0
+	github.com/anyproto/any-sync v0.14.1
 	github.com/cheggaaa/mb/v3 v3.0.3
 	github.com/stretchr/testify v1.12.1
 	go.mongodb.org/mongo-driver v1.17.10
